@@ -1,2 +1,2 @@
 # cloud-code
-A dead simple way to run Claude Code in cloude
+A dead simple way to run Claude Code in the cloud.
